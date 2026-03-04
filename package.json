@@ -1,0 +1,30 @@
+{
+    "name": "aeyron-tunnel",
+    "version": "1.0.0",
+    "description": "Expose local servers to the internet via HTTPS tunneling",
+    "type": "module",
+    "scripts": {
+        "build": "tsc",
+        "server": "node dist/server/index.js",
+        "tunnel": "node dist/client/index.js",
+        "dev:server": "tsx src/server/index.ts",
+        "dev:tunnel": "tsx src/client/index.ts"
+    },
+    "bin": {
+        "aeyron-tunnel": "./dist/client/index.js"
+    },
+    "dependencies": {
+        "chalk": "^5.4.1",
+        "commander": "^13.1.0",
+        "express": "^5.1.0",
+        "nanoid": "^5.1.5",
+        "ws": "^8.18.2"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.0",
+        "@types/node": "^22.10.7",
+        "@types/ws": "^8.18.1",
+        "tsx": "^4.19.4",
+        "typescript": "^5.7.3"
+    }
+}
